@@ -15,7 +15,7 @@ This is a Tamil version of the popular word game, Wordle. It was made as a fun w
 
 
 ## Live Demo
-You can check out the live demo of the project [here](https://wordle.si-bi.com).
+You can check out the live demo of the project [here](https://wordle.sibibuilds.com).
 
 ## Built With
 - [TypeScript](https://www.typescriptlang.org/) - Strict syntactical superset of JavaScript adding optional static typing.
