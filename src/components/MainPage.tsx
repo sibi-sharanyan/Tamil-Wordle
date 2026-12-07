@@ -430,7 +430,7 @@ export default function MainPage() {
                 const date2 = dayjs(dayjs().format("YYYY-MM-DD"));
                 const diffDays = date2.diff(date1, "day");
 
-                let text = `https://tamil-wordle.netlify.app ${diffDays} ${
+                let text = `https://wordle.sibibuilds.com ${diffDays} ${
                   currentRow === 5 ? (isCorrect ? 6 : "X") : currentRow
                 }/6 \n`;
                 for (let i = 0; i < currentRow + 1; i++) {
